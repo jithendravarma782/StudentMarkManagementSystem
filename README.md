@@ -1,8 +1,6 @@
 # StudentMarkManagementSystem
 
 
-# Student Mark Management System
-
 🚀 **Live Demo:** [Click here to open the application](https://studentmarkmanagementsystem.onrender.com/)
 
 # Student Mark Management System
